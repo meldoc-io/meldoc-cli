@@ -1,5 +1,5 @@
 {
-  "latest": "1.4.6",
+  "latest": "1.4.7",
   "versions": {
     "1.2.33-beta": {
       "files": {
@@ -239,6 +239,16 @@
         "darwin/arm64": "v1.4.6/meldoc-1.4.6-darwin-arm64.tar.gz",
         "windows/amd64": "v1.4.6/meldoc-1.4.6-windows-amd64.zip",
         "windows/arm64": "v1.4.6/meldoc-1.4.6-windows-arm64.zip"
+      }
+    },
+    "1.4.7": {
+      "files": {
+        "linux/amd64": "v1.4.7/meldoc-1.4.7-linux-amd64.tar.gz",
+        "linux/arm64": "v1.4.7/meldoc-1.4.7-linux-arm64.tar.gz",
+        "darwin/amd64": "v1.4.7/meldoc-1.4.7-darwin-amd64.tar.gz",
+        "darwin/arm64": "v1.4.7/meldoc-1.4.7-darwin-arm64.tar.gz",
+        "windows/amd64": "v1.4.7/meldoc-1.4.7-windows-amd64.zip",
+        "windows/arm64": "v1.4.7/meldoc-1.4.7-windows-arm64.zip"
       }
     }
   }
